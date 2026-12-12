@@ -1,0 +1,10 @@
+# Ignore everything in the local dev workspace except the built Mihon repo files
+/*
+
+!.gitignore
+!index.min.json
+!repo.json
+!apk/
+!apk/**
+!icon/
+!icon/**
