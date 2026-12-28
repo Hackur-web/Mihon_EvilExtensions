@@ -1,7 +1,7 @@
 [
   {
-    "id": "novelbin",
-    "name": "Novel Bin",
+    "id": "novelbin_evil",
+    "name": "novelbin_evil",
     "site": "https://novelbin.xyz/",
     "lang": "English",
     "version": "3.0.3",
