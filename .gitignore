@@ -1,4 +1,4 @@
-# Ignore everything in the local dev workspace except the built Mihon repo files
+# Ignore everything in the local dev workspace except the built Mihon & LNReader repo files
 /*
 
 !.gitignore
@@ -8,3 +8,7 @@
 !apk/**
 !icon/
 !icon/**
+!lnreader/
+lnreader/*
+!lnreader/dist/
+!lnreader/dist/**
